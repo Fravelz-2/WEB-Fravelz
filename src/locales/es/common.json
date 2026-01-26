@@ -20,5 +20,9 @@
   "project_info": "Info",
   "project_coming_soon": "Próximamente",
   "project_web": "Web",
-  "project_github": "GitHub"
+  "project_github": "GitHub",
+  "error_404_title": "404 - Página no encontrada",
+  "error_404_message": "Oops! La página que buscas no existe.",
+  "error_404_description": "Parece que te has perdido en el ciberespacio. No te preocupes, todos nos perdemos a veces.",
+  "error_404_back_home": "Volver al inicio"
 }
