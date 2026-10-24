@@ -4,6 +4,13 @@ import image2 from "@/assets/images-projects/starcrypt/image2.webp";
 import image3 from "@/assets/images-projects/starcrypt/image3.webp";
 import image4 from "@/assets/images-projects/starcrypt/image4.webp";
 import image5 from "@/assets/images-projects/starcrypt/image5.webp";
+import image6 from "@/assets/images-projects/starcrypt/image6.webp";
+import image7 from "@/assets/images-projects/starcrypt/image7.webp";
+import image8 from "@/assets/images-projects/starcrypt/image8.webp";
+import image9 from "@/assets/images-projects/starcrypt/image9.webp";
+import image10 from "@/assets/images-projects/starcrypt/image10.webp";
+import image11 from "@/assets/images-projects/starcrypt/image11.webp";
+import image12 from "@/assets/images-projects/starcrypt/image12.webp";
 
 export const projectStarcrypt: Project = {
   slug: "starcrypt",
@@ -26,7 +33,19 @@ export const projectStarcrypt: Project = {
     zh: "面向拉美的 C2C 市场，用法币 Mercado Pago。加密、钱包与托管暂缓，不在 2026 关键路径；含买家、卖家与管理面板。",
   },
   featuredImage: starcryptImg,
-  screenshots: [image2, image3, image4, image5],
+  screenshots: [
+    image2,
+    image3,
+    image4,
+    image5,
+    image6,
+    image7,
+    image8,
+    image9,
+    image10,
+    image11,
+    image12,
+  ],
   technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Firebase", "Mercado Pago", "wagmi", "Vercel Blob"],
   category: "fullstack",
   demoUrl: "https://starcrypt-uvz1.vercel.app/",
