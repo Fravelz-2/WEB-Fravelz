@@ -73,7 +73,7 @@ Honesty badge keys (must stay aligned ×4): `project_honesty_demo` | `piloto` | 
 - Never add `Co-authored-by: Cursor` (or other AI trailers).
 - Branch from `main`, open PR with **what** + **why**. Large design changes: open an issue first.
 
-Agent `/auto-commit` protocol: [`.cursor/commands/auto-commit.md`](./.cursor/commands/auto-commit.md).
+Agent `/auto-commit` protocol: `~/.cursor/commands/auto-commit.md`.
 
 ---
 
