@@ -3,6 +3,10 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "packageManager": "pnpm@11.1.1",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
@@ -16,10 +20,13 @@
     "lint:md": "markdownlint-cli2",
     "lint:md:fix": "markdownlint-cli2 --fix",
     "style": "pnpm run format && pnpm run lint:fix",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "react:doctor": "react-doctor . --verbose",
     "lighthouse:local": "unlighthouse --site http://localhost:3000",
     "lighthouse:budget": "node scripts/lighthouse-budget.mjs",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "ci": "pnpm run lint && pnpm run typecheck && pnpm run format:check && pnpm run test && pnpm run react:doctor && pnpm run build"
   },
   "dependencies": {
     "@sentry/nextjs": "^11.8.0",
@@ -50,7 +57,8 @@
     "react-doctor": "^0.9.18",
     "tailwindcss": "^4.3.3",
     "typescript": "6.0.3",
-    "unlighthouse": "^0.19.1"
+    "unlighthouse": "^0.19.1",
+    "vitest": "^4.1.12"
   },
   "optionalDependencies": {
     "sharp": "^0.35.5"
