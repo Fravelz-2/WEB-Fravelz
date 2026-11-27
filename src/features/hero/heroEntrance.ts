@@ -39,15 +39,28 @@ export function runHeroEntrance(onComplete?: () => void): () => void {
 
   const wide = window.innerWidth >= 1024;
   let timeline: gsap.core.Timeline | null = null;
+  let finished = false;
+
+  const finish = () => {
+    if (finished) return;
+    finished = true;
+    clearHeroPending(root);
+    onComplete?.();
+  };
+
+  // Safety: never leave the hero stuck invisible if the tween fails to complete.
+  const safety = window.setTimeout(finish, 2800);
 
   setHeroInitialState(wide);
+  // Hand off from CSS pending styles to GSAP inline styles immediately.
+  clearHeroPending(root);
 
   const ctx = gsap.context(() => {
     timeline = gsap.timeline({
       defaults: { ease: "power3.out", immediateRender: false },
       onComplete: () => {
-        clearHeroPending(root);
-        onComplete?.();
+        window.clearTimeout(safety);
+        finish();
       },
     });
 
@@ -69,8 +82,9 @@ export function runHeroEntrance(onComplete?: () => void): () => void {
   }, root);
 
   return () => {
+    window.clearTimeout(safety);
     timeline?.kill();
     ctx.revert();
-    clearHeroPending(root);
+    finish();
   };
 }

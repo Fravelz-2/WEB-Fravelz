@@ -3,6 +3,7 @@ import dynamic from "next/dynamic";
 import AboutMeSection from "@/features/about-me/AboutMeSection";
 import ContactSection from "@/features/contact/ContactSection";
 import HobbiesSection from "@/features/hobbies/HobbiesSection";
+import HeroEntrance from "@/features/hero/components/HeroEntrance";
 import HeroSection from "@/features/hero/HeroSection";
 import ProjectsSection from "@/features/projects/ProjectsSection";
 import TechnologiesSection from "@/features/technologies/TechnologiesSection";
@@ -16,10 +17,12 @@ import homeStyles from "./HomeMain.module.css";
 import type { Language } from "@/lib/i18n-routing";
 import { getTranslations } from "@/utils/i18n";
 
-/** GSAP client islands — dynamic so ScrollTrigger/core stay off the critical RSC payload. */
-const HeroEntrance = dynamic(() => import("@/features/hero/components/HeroEntrance"));
+/** GSAP scroll island — keep ScrollTrigger off the critical RSC payload. HeroEntrance stays eager so the hero is never stuck pending. */
 const HomeAmbientGlow = dynamic(() => import("./components/HomeAmbientGlow").then((m) => m.HomeAmbientGlow));
 const HomeScroll = dynamic(() => import("./HomeScroll"));
+
+const PANEL_CLASS =
+  "panel shrink-0 min-w-[100vw] w-screen h-fit lg:h-screen flex justify-center items-center";
 
 export default async function HomeMain({ lang }: { lang: Language }) {
   const t = getTranslations(lang);
@@ -29,31 +32,29 @@ export default async function HomeMain({ lang }: { lang: Language }) {
       <Particles />
       <HomeAmbientGlow />
 
-      <main className="home-scroll-layer relative z-10 overflow-x-hidden">
-        <section className="relative overflow-x-hidden overflow-y-visible">
+      {/* overflow-x must NOT wrap the horizontal pin — it breaks ScrollTrigger pin */}
+      <main className="home-scroll-layer relative z-10">
+        <section className="relative overflow-y-visible">
           <HeroEntrance>
             <HeroSection lang={lang} />
           </HeroEntrance>
         </section>
 
-        <div className="horizontal relative w-full overflow-x-hidden">
+        <div className="horizontal relative w-full">
           <h2 className="sr-only">{t.home_horizontal_region_aria ?? "Portfolio sections with horizontal scroll"}</h2>
-          <div className="home-panels-track flex min-h-full max-lg:flex-col max-lg:gap-14">
+          <div className="home-panels-track flex min-h-full max-lg:flex-col max-lg:gap-14 will-change-transform">
             <ProjectsSection
               lang={lang}
-              classname="panel min-w-screen h-fit lg:h-screen flex justify-center items-center px-4 sm:px-6 lg:px-8"
+              classname={`${PANEL_CLASS} px-4 sm:px-6 lg:px-8`}
             />
-            <TechnologiesSection
-              lang={lang}
-              classname="panel min-w-screen h-fit lg:h-screen flex justify-center items-center"
-            />
+            <TechnologiesSection lang={lang} classname={PANEL_CLASS} />
             <AboutMeSection
               lang={lang}
-              classname="panel min-w-screen h-fit lg:h-screen flex flex-col justify-center items-center p-6 sm:p-8 lg:p-10"
+              classname={`${PANEL_CLASS} flex-col p-6 sm:p-8 lg:p-10`}
             />
             <HobbiesSection
               lang={lang}
-              classname="panel min-w-screen h-fit lg:h-screen flex flex-col justify-center items-center px-4 sm:px-6 lg:px-8"
+              classname={`${PANEL_CLASS} flex-col px-4 sm:px-6 lg:px-8`}
             />
           </div>
         </div>

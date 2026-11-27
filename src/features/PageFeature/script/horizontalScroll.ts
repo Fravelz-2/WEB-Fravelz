@@ -213,17 +213,21 @@ export function horizontalScroll() {
 
   const sections = getPanels();
   const container = document.querySelector<HTMLElement>(`${HOME_SCROLL_LAYER} .home-panels-track`);
+  const trigger = document.querySelector<HTMLElement>(`${HOME_SCROLL_LAYER} .horizontal`);
 
-  if (!container || sections.length === 0) return;
+  if (!container || !trigger || sections.length === 0) return;
 
-  horizontalAnim = gsap.to(sections, {
-    xPercent: -100 * (sections.length - 1),
+  // Animate the track (not each panel) so panel reveal tweens on children don't fight xPercent.
+  horizontalAnim = gsap.to(container, {
+    x: () => -(container.scrollWidth - window.innerWidth),
     ease: "none",
     scrollTrigger: {
-      trigger: `${HOME_SCROLL_LAYER} .horizontal`,
+      trigger,
       pin: true,
       scrub: 1,
-      end: () => "+=" + (container.scrollWidth - window.innerWidth),
+      anticipatePin: 1,
+      invalidateOnRefresh: true,
+      end: () => `+=${Math.max(container.scrollWidth - window.innerWidth, 1)}`,
     },
   });
 

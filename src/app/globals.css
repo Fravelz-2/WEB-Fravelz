@@ -181,6 +181,7 @@
 
   body {
     color: inherit;
+    overflow-x: hidden;
   }
 
   /*
