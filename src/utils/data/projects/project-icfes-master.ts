@@ -1,4 +1,5 @@
 import type { Project } from "../project-types";
+import { webs } from "@/lib/webs";
 import icfesMasterImg from "@/assets/images-projects/icfes-master/index.webp";
 import image1 from "@/assets/images-projects/icfes-master/image1.webp";
 import image2 from "@/assets/images-projects/icfes-master/image2.webp";
@@ -42,7 +43,7 @@ export const projectIcfesMaster: Project = {
     "OpenAI API",
   ],
   category: "fullstack",
-  demoUrl: "https://icfes-master.vercel.app/",
+  demoUrl: webs.icfesMaster,
   githubUrl: "https://github.com/FraVelz/WEB-ICFES-Master",
   featured: true,
   year: 2026,

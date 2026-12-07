@@ -1,4 +1,5 @@
 import type { Project } from "../project-types";
+import { webs } from "@/lib/webs";
 import starcryptImg from "@/assets/images-projects/starcrypt/index.webp";
 import image2 from "@/assets/images-projects/starcrypt/image2.webp";
 import image3 from "@/assets/images-projects/starcrypt/image3.webp";
@@ -36,7 +37,7 @@ export const projectStarcrypt: Project = {
   screenshots: [image2, image3, image4, image5, image6, image7, image8, image9, image10, image11, image12],
   technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Firebase", "Mercado Pago", "wagmi", "Vercel Blob"],
   category: "fullstack",
-  demoUrl: "https://starcrypt-uvz1.vercel.app/",
+  demoUrl: webs.starcrypt,
   githubUrl: "https://github.com/FraVelz/starcrypt",
   privateRepo: true,
   featured: true,

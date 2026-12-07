@@ -1,4 +1,5 @@
 import type { Project } from "../project-types";
+import { webs } from "@/lib/webs";
 import fvStoreImg from "@/assets/images-projects/fv-store/index.webp";
 import image2 from "@/assets/images-projects/fv-store/image2.webp";
 import image3 from "@/assets/images-projects/fv-store/image3.webp";
@@ -32,7 +33,7 @@ export const projectFvStore: Project = {
   screenshots: [image2, image3, image4, image5, image6, image7, image8],
   technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Radix UI", "Firebase"],
   category: "fullstack",
-  demoUrl: "https://fv-store.vercel.app/",
+  demoUrl: webs.fvStore,
   githubUrl: "https://github.com/FraVelz/fv-store",
   privateRepo: true,
   featured: false,

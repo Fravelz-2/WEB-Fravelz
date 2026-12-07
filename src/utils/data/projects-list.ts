@@ -1,13 +1,13 @@
 import type { Project } from "./project-types";
 
 import { projectIcfesMaster } from "./projects/project-icfes-master";
-import { projectEcoBogota } from "./projects/project-eco-bogota";
 import { projectSpidermanBnd } from "./projects/project-spiderman-bnd";
 import { projectStarcrypt } from "./projects/project-starcrypt";
 import { projectWebMarcadores } from "./projects/project-web-marcadores";
 import { projectVideoStudio } from "./projects/project-video-studio";
 import { projectWebProsperity } from "./projects/project-web-prosperity";
 import { projectWebTodoList } from "./projects/project-web-todo-list";
+import { projectComvelzAgency } from "./projects/project-comvelz-agency";
 import { projectFvStore } from "./projects/project-fv-store";
 import { projectFrontendMentorNextjs } from "./projects/project-frontend-mentor-nextjs";
 import { projectFravelzPortfolio } from "./projects/project-fravelz-portfolio";
@@ -20,11 +20,11 @@ export const projects: Project[] = [
   projectIcfesMaster,
   projectWebMarcadores,
   projectVideoStudio,
-  projectEcoBogota,
   projectNotasHacking,
   projectWebTodoList,
   projectWebProsperity,
   projectFrontendMentorNextjs,
   projectFvStore,
+  projectComvelzAgency,
   projectFravelzPortfolio,
 ];

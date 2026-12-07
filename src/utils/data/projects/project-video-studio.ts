@@ -1,4 +1,5 @@
 import type { Project } from "../project-types";
+import { webs } from "@/lib/webs";
 import videoStudioImg from "@/assets/images-projects/video-studio/index.webp";
 import image2 from "@/assets/images-projects/video-studio/image2.webp";
 import image3 from "@/assets/images-projects/video-studio/image3.webp";
@@ -32,7 +33,7 @@ export const projectVideoStudio: Project = {
   screenshots: [image2, image3, image4, image5, image6],
   technologies: ["Next.js", "React", "TypeScript", "FFmpeg", "Cloudflare R2", "SQLite", "pnpm monorepo"],
   category: "fullstack",
-  demoUrl: "https://video-studio-nu.vercel.app",
+  demoUrl: webs.videoStudio,
   githubUrl: "https://github.com/FraVelz/video-studio",
   privateRepo: true,
   featured: true,
@@ -96,28 +97,28 @@ export const projectVideoStudio: Project = {
       "Cloudflare R2 para biblioteca Recursos (LIBRARY_SOURCE=r2)",
       "Automate A (talking head) y C (long → clips) con smokes herméticos",
       "APIs con Authorization Bearer; STUDIO_API_TOKEN",
-      "Demo UI: https://video-studio-nu.vercel.app — worker solo en host local",
+      `Demo UI: ${webs.videoStudio} — worker solo en host local`,
     ],
     en: [
       "pnpm monorepo: apps/web (Next.js), apps/worker (FFmpeg/ASR), packages/db (SQLite)",
       "Cloudflare R2 for the Recursos library (LIBRARY_SOURCE=r2)",
       "Automate A (talking head) and C (long → clips) with hermetic smokes",
       "APIs with Authorization Bearer; STUDIO_API_TOKEN",
-      "UI demo: https://video-studio-nu.vercel.app — worker only on the local host",
+      `UI demo: ${webs.videoStudio} — worker only on the local host`,
     ],
     ru: [
       "pnpm monorepo: apps/web (Next.js), apps/worker (FFmpeg/ASR), packages/db (SQLite)",
       "Cloudflare R2 для библиотеки Recursos (LIBRARY_SOURCE=r2)",
       "Automate A (talking head) и C (long → clips) с hermetic smoke",
       "API с Authorization Bearer; STUDIO_API_TOKEN",
-      "UI-демо: https://video-studio-nu.vercel.app — worker только на локальном хосте",
+      `UI-демо: ${webs.videoStudio} — worker только на локальном хосте`,
     ],
     zh: [
       "pnpm monorepo：apps/web（Next.js）、apps/worker（FFmpeg/ASR）、packages/db（SQLite）",
       "Cloudflare R2 素材库 Recursos（LIBRARY_SOURCE=r2）",
       "Automate A（口播）与 C（长视频切片）及 hermetic smoke",
       "API 使用 Authorization Bearer；STUDIO_API_TOKEN",
-      "UI demo：https://video-studio-nu.vercel.app — worker 仅在本地主机",
+      `UI demo：${webs.videoStudio} — worker 仅在本地主机`,
     ],
   },
 };

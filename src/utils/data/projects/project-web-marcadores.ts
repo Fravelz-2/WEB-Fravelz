@@ -1,4 +1,5 @@
 import type { Project } from "../project-types";
+import { webs } from "@/lib/webs";
 import marcadoresImg from "@/assets/images-projects/marcadores/index.webp";
 import image2 from "@/assets/images-projects/marcadores/image2.webp";
 import image3 from "@/assets/images-projects/marcadores/image3.webp";
@@ -36,7 +37,7 @@ export const projectWebMarcadores: Project = {
   screenshots: [image2, image3, image4, image5, image6, image7, image8, image9, image10, image11, image12],
   technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase", "Motion", "Recharts"],
   category: "fullstack",
-  demoUrl: "https://web-marcadores.vercel.app/",
+  demoUrl: webs.webMarcadores,
   githubUrl: "https://github.com/FraVelz/WEB-Marcadores",
   featured: true,
   year: 2026,

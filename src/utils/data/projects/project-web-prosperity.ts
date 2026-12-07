@@ -1,4 +1,5 @@
 import type { Project } from "../project-types";
+import { webs } from "@/lib/webs";
 import prosperityImg from "@/assets/images-projects/prosperity/index.webp";
 import image1 from "@/assets/images-projects/prosperity/image1.webp";
 import image2 from "@/assets/images-projects/prosperity/image2.webp";
@@ -39,7 +40,7 @@ export const projectWebProsperity: Project = {
     "Three.js",
   ],
   category: "frontend",
-  demoUrl: "https://prosperity-six.vercel.app/",
+  demoUrl: webs.prosperity,
   githubUrl: "https://github.com/FraVelz/WEB-Prosperity",
   featured: false,
   year: 2026,

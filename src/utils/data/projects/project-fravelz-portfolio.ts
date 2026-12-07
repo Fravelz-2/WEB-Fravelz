@@ -1,4 +1,5 @@
 import type { Project } from "../project-types";
+import { webs } from "@/lib/webs";
 
 import portfolioImg from "@/assets/images-projects/portfolio/index.webp";
 import image1 from "@/assets/images-projects/portfolio/image1.webp";
@@ -31,7 +32,7 @@ export const projectFravelzPortfolio: Project = {
   featuredImage: portfolioImg,
   technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "GSAP"],
   category: "frontend",
-  demoUrl: "https://fravelz.vercel.app/",
+  demoUrl: webs.portfolio,
   githubUrl: "https://github.com/FraVelz/WEB-Fravelz",
   featured: true,
   year: 2026,

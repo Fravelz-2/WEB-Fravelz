@@ -1,21 +1,4 @@
 {
-  "eco-bogota": {
-    "featured": "https://fravelz.vercel.app/images/linkedin/eco-bogota/01.jpg",
-    "gallery": "https://fravelz.vercel.app/images/linkedin/eco-bogota/gallery.jpg",
-    "all": "https://fravelz.vercel.app/images/linkedin/eco-bogota/all.jpg",
-    "images": [
-      "https://fravelz.vercel.app/images/linkedin/eco-bogota/01.jpg",
-      "https://fravelz.vercel.app/images/linkedin/eco-bogota/02.jpg",
-      "https://fravelz.vercel.app/images/linkedin/eco-bogota/03.jpg",
-      "https://fravelz.vercel.app/images/linkedin/eco-bogota/04.jpg",
-      "https://fravelz.vercel.app/images/linkedin/eco-bogota/05.jpg",
-      "https://fravelz.vercel.app/images/linkedin/eco-bogota/06.jpg",
-      "https://fravelz.vercel.app/images/linkedin/eco-bogota/07.jpg",
-      "https://fravelz.vercel.app/images/linkedin/eco-bogota/08.jpg",
-      "https://fravelz.vercel.app/images/linkedin/eco-bogota/09.jpg",
-      "https://fravelz.vercel.app/images/linkedin/eco-bogota/10.jpg"
-    ]
-  },
   "fravelz-portfolio": {
     "featured": "https://fravelz.vercel.app/images/linkedin/fravelz-portfolio/01.jpg",
     "gallery": "https://fravelz.vercel.app/images/linkedin/fravelz-portfolio/gallery.jpg",

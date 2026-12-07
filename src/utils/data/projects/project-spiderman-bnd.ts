@@ -1,4 +1,5 @@
 import type { Project } from "../project-types";
+import { webs } from "@/lib/webs";
 import spidermanBndImg from "@/assets/images-projects/spiderman-bnd/index.webp";
 import image2 from "@/assets/images-projects/spiderman-bnd/image2.webp";
 import image3 from "@/assets/images-projects/spiderman-bnd/image3.webp";
@@ -30,7 +31,7 @@ export const projectSpidermanBnd: Project = {
   screenshots: [image2, image3, image4, image5, image6],
   technologies: ["Astro", "TypeScript", "GSAP", "Tailwind CSS", "React", "Canvas"],
   category: "frontend",
-  demoUrl: "https://spiderman-bnd-landing-eight.vercel.app",
+  demoUrl: webs.spiderman,
   githubUrl: "https://github.com/FraVelz/spiderman-bnd-landing",
   privateRepo: true,
   featured: true,

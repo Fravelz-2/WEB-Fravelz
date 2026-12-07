@@ -1,4 +1,5 @@
 import type { Project } from "../project-types";
+import { webs } from "@/lib/webs";
 
 import frontendMentorNextImg from "@/assets/images-projects/frontend-mentor/index.webp";
 import image1 from "@/assets/images-projects/frontend-mentor/image1.webp";
@@ -30,7 +31,7 @@ export const projectFrontendMentorNextjs: Project = {
   technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vitest"],
   category: "frontend",
   githubUrl: "https://github.com/FraVelz/Frontend-Mentor-Nextjs",
-  demoUrl: "https://frontend-mentor-nextjs-one.vercel.app/",
+  demoUrl: webs.frontendMentor,
   featured: false,
   year: 2026,
   inDevelopment: true,

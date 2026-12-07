@@ -20,7 +20,6 @@ Ticket **A1-7** — verify plan-11 honesty badges/copy intact after mid-wave (A1
 | icfes-master | piloto |
 | web-marcadores | demo |
 | starcrypt | piloto, privado |
-| eco-bogota | piloto, privado |
 | web-todo-list | lab |
 | web-prosperity | demo |
 | fv-store | demo, privado |

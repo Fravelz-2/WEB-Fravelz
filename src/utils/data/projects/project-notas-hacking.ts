@@ -1,4 +1,5 @@
 import type { Project } from "../project-types";
+import { webs } from "@/lib/webs";
 
 import NotasHackingImg from "@/assets/images-projects/notas-de-hacking/index.webp";
 import image2 from "@/assets/images-projects/notas-de-hacking/image2.webp";
@@ -30,7 +31,7 @@ export const projectNotasHacking: Project = {
   featuredImage: NotasHackingImg,
   technologies: ["Astro", "Starlight", "MDX", "Markdown"],
   category: "frontend",
-  demoUrl: "https://fravelz.github.io/WEB-Notas-de-Hacking/",
+  demoUrl: webs.notasHacking,
   githubUrl: "https://github.com/FraVelz/WEB-Notas-de-Hacking",
   year: 2025,
   inDevelopment: false,

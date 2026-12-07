@@ -1,4 +1,5 @@
 import type { Project } from "../project-types";
+import { webs } from "@/lib/webs";
 import webTodoListImg from "@/assets/images-projects/todo-list/index.webp";
 import image2 from "@/assets/images-projects/todo-list/image2.webp";
 import image3 from "@/assets/images-projects/todo-list/image3.webp";
@@ -42,7 +43,7 @@ export const projectWebTodoList: Project = {
     "Vitest",
   ],
   category: "fullstack",
-  demoUrl: "https://web-to-do-list-pi.vercel.app/",
+  demoUrl: webs.todoList,
   githubUrl: "https://github.com/FraVelz/WEB-To-do-List",
   featured: false,
   year: 2026,
