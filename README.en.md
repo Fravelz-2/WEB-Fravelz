@@ -66,7 +66,7 @@ pnpm install
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). CI uses Node 22 and pnpm 11.1.1.
+Open [http://localhost:3001](http://localhost:3001). CI uses Node 22 and pnpm 11.1.1.
 
 > [!TIP]
 > `pnpm dev` is enough. The public URL already falls back to `https://fravelz.vercel.app` if you skip `.env.example`.
