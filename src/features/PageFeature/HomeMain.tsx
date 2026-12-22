@@ -21,8 +21,7 @@ import { getTranslations } from "@/utils/i18n";
 const HomeAmbientGlow = dynamic(() => import("./components/HomeAmbientGlow").then((m) => m.HomeAmbientGlow));
 const HomeScroll = dynamic(() => import("./HomeScroll"));
 
-const PANEL_CLASS =
-  "panel shrink-0 min-w-[100vw] w-screen h-fit lg:h-screen flex justify-center items-center";
+const PANEL_CLASS = "panel shrink-0 min-w-[100vw] w-screen h-fit lg:h-screen flex justify-center items-center";
 
 export default async function HomeMain({ lang }: { lang: Language }) {
   const t = getTranslations(lang);
@@ -42,20 +41,11 @@ export default async function HomeMain({ lang }: { lang: Language }) {
 
         <div className="horizontal relative w-full">
           <h2 className="sr-only">{t.home_horizontal_region_aria ?? "Portfolio sections with horizontal scroll"}</h2>
-          <div className="home-panels-track flex min-h-full max-lg:flex-col max-lg:gap-14 will-change-transform">
-            <ProjectsSection
-              lang={lang}
-              classname={`${PANEL_CLASS} px-4 sm:px-6 lg:px-8`}
-            />
+          <div className="home-panels-track flex min-h-full will-change-transform max-lg:flex-col max-lg:gap-14">
+            <ProjectsSection lang={lang} classname={`${PANEL_CLASS} px-4 sm:px-6 lg:px-8`} />
             <TechnologiesSection lang={lang} classname={PANEL_CLASS} />
-            <AboutMeSection
-              lang={lang}
-              classname={`${PANEL_CLASS} flex-col p-6 sm:p-8 lg:p-10`}
-            />
-            <HobbiesSection
-              lang={lang}
-              classname={`${PANEL_CLASS} flex-col px-4 sm:px-6 lg:px-8`}
-            />
+            <AboutMeSection lang={lang} classname={`${PANEL_CLASS} flex-col p-6 sm:p-8 lg:p-10`} />
+            <HobbiesSection lang={lang} classname={`${PANEL_CLASS} flex-col px-4 sm:px-6 lg:px-8`} />
           </div>
         </div>
 

@@ -49,10 +49,7 @@ export const webs = {
   about: pick(WEB_PORTS.about, "https://about-fravelz.vercel.app/"),
   blender: pick(WEB_PORTS.blender, undefined),
   fv: pick(WEB_PORTS.fv, undefined),
-  frontendMentor: pick(
-    WEB_PORTS.frontendMentor,
-    "https://frontend-mentor-nextjs-one.vercel.app/",
-  ),
+  frontendMentor: pick(WEB_PORTS.frontendMentor, "https://frontend-mentor-nextjs-one.vercel.app/"),
   fvStore: pick(WEB_PORTS.fvStore, "https://fv-store.vercel.app/"),
   icfesMaster: pick(WEB_PORTS.icfesMaster, "https://icfes-master.vercel.app/"),
   notasHacking: pick(
@@ -61,30 +58,15 @@ export const webs = {
     "/WEB-Notas-de-Hacking/",
   ),
   starcrypt: pick(WEB_PORTS.starcrypt, "https://starcrypt-uvz1.vercel.app/"),
-  webMarcadores: pick(
-    WEB_PORTS.webMarcadores,
-    "https://web-marcadores.vercel.app/",
-  ),
+  webMarcadores: pick(WEB_PORTS.webMarcadores, "https://web-marcadores.vercel.app/"),
   prosperity: pick(WEB_PORTS.prosperity, "https://prosperity-six.vercel.app/"),
   todoList: pick(WEB_PORTS.todoList, "https://web-to-do-list-pi.vercel.app/"),
-  comvelzAgency: pick(
-    WEB_PORTS.comvelzAgency,
-    "https://comvelz-agency.vercel.app/",
-  ),
+  comvelzAgency: pick(WEB_PORTS.comvelzAgency, "https://comvelz-agency.vercel.app/"),
   videoStudio: pick(WEB_PORTS.videoStudio, "https://video-studio-nu.vercel.app/"),
   ayudandoAndo: pick(WEB_PORTS.ayudandoAndo, "https://ayudando-ando.vercel.app/"),
-  minutosBogota: pick(
-    WEB_PORTS.minutosBogota,
-    "https://minutos-bogota.vercel.app/",
-  ),
-  perspectivaNoticias: pick(
-    WEB_PORTS.perspectivaNoticias,
-    "https://perspectiva-noticias.vercel.app/",
-  ),
-  spiderman: pick(
-    WEB_PORTS.spiderman,
-    "https://spiderman-bnd-landing-eight.vercel.app/",
-  ),
+  minutosBogota: pick(WEB_PORTS.minutosBogota, "https://minutos-bogota.vercel.app/"),
+  perspectivaNoticias: pick(WEB_PORTS.perspectivaNoticias, "https://perspectiva-noticias.vercel.app/"),
+  spiderman: pick(WEB_PORTS.spiderman, "https://spiderman-bnd-landing-eight.vercel.app/"),
   mejoresIdeas: pick(WEB_PORTS.mejoresIdeas, undefined),
   geonexus: pick(WEB_PORTS.geonexus, undefined),
   icfesAdmin: pick(WEB_PORTS.icfesAdmin, undefined),
