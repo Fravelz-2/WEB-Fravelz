@@ -5,7 +5,7 @@ Me inscribo a la oferta de programador/a web de la landing de SPIDER-MAN: Brand 
 Soy desarrollador fullstack con foco frontend. Cumplo el stack base (HTML, CSS, JavaScript, Git y GitHub) y trabajo a diario con React, Next.js, TypeScript, Tailwind y Astro. Mis productos en producción combinan UI fluida con datos/auth cuando hace falta, con demos públicas y código en GitHub.
 
 Proyectos recientes:
-• WEB Marcadores — https://web-marcadores.vercel.app/ (Next.js, Supabase, UI tipo explorador)
+• WEB Marcadores — https://web-marcadores-woad.vercel.app/ (Next.js, Supabase, UI tipo explorador)
 • WEB To-Do List — https://web-to-do-list-pi.vercel.app/ (Next.js, Prisma/PostgreSQL, UI Inbox/Hoy/Próximo)
 • ICFES Master — https://icfes-master.vercel.app/ (Next.js, Supabase, GSAP, landing + app)
 • Portfolio: https://fravelz.vercel.app/es

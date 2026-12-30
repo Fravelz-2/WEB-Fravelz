@@ -22,7 +22,7 @@ Desarrollador fullstack con foco frontend: HTML, CSS, JavaScript, Git y GitHub, 
 ### WEB Marcadores
 
 <p class="project-meta">
-Demo: https://web-marcadores.vercel.app/ · Código: https://github.com/FraVelz/WEB-Marcadores
+Demo: https://web-marcadores-woad.vercel.app/ · Código: https://github.com/FraVelz/WEB-Marcadores
 </p>
 
 - App fullstack (Next.js, React, TypeScript, Tailwind) con UI tipo explorador, atajos y Motion: navegación rápida y experiencia cuidada.

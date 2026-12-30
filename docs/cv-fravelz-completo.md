@@ -175,7 +175,7 @@ desarrollo** en los datos.
 - **Resumen:** gestor de marcadores con autenticación y base de datos en Supabase; carpetas, etiquetas, búsqueda,
   referencia de atajos; modo demo sin cuenta.
 - **Stack:** Next.js, React, Supabase, Tailwind CSS, TypeScript  
-- **Demo:** <https://web-marcadores.vercel.app/>  
+- **Demo:** <https://web-marcadores-woad.vercel.app/>  
 - **Categoría en datos:** fullstack (frontend + backend vía Supabase).
 
 ### 6. Notas de Hacking
