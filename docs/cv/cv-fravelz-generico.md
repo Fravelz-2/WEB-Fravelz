@@ -4,7 +4,7 @@
 
 <p class="meta">
 Bogotá, Colombia · fravelz@proton.me<br>
-Portfolio: https://fravelz.vercel.app/es · GitHub: https://github.com/FraVelz
+Portfolio: https://fravelz.vercel.app/es · GitHub: https://github.com/Fravelz-2
 </p>
 
 ## Perfil
@@ -22,7 +22,7 @@ Desarrollador fullstack con foco frontend: HTML, CSS, JavaScript, Git y GitHub, 
 ### WEB Marcadores
 
 <p class="project-meta">
-Demo: https://web-marcadores-woad.vercel.app/ · Código: https://github.com/FraVelz/WEB-Marcadores
+Demo: https://web-marcadores-woad.vercel.app/ · Código: https://github.com/Fravelz-2/WEB-Marcadores
 </p>
 
 - App fullstack (Next.js, React, TypeScript, Tailwind) para organizar enlaces en carpetas con UI tipo explorador, atajos de teclado y animaciones (Motion).
@@ -32,7 +32,7 @@ Demo: https://web-marcadores-woad.vercel.app/ · Código: https://github.com/Fra
 ### WEB To-Do List
 
 <p class="project-meta">
-Demo: https://web-to-do-list-pi.vercel.app/ · Código: https://github.com/FraVelz/WEB-To-do-List
+Demo: https://web-to-do-list-pi.vercel.app/ · Código: https://github.com/Fravelz-2/WEB-To-do-List
 </p>
 
 - Gestor de tareas con vistas Inbox, Hoy y Próximo, etiquetas, búsqueda y tema claro/oscuro (Next.js, React, TypeScript, Tailwind).
@@ -42,7 +42,7 @@ Demo: https://web-to-do-list-pi.vercel.app/ · Código: https://github.com/FraVe
 ### ICFES Master
 
 <p class="project-meta">
-Demo: https://icfes-master.vercel.app/ · Código: https://github.com/FraVelz/WEB-ICFES-Master
+Demo: https://icfes-master.vercel.app/ · Código: https://github.com/Fravelz-2/WEB-ICFES-Master
 </p>
 
 - Producto educativo fullstack (Next.js, React, TypeScript, Tailwind) para práctica Saber 11°: áreas, simulacros, progreso y landing de captación.

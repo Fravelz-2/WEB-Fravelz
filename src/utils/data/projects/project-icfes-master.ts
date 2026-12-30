@@ -44,7 +44,7 @@ export const projectIcfesMaster: Project = {
   ],
   category: "fullstack",
   demoUrl: webs.icfesMaster,
-  githubUrl: "https://github.com/FraVelz/WEB-ICFES-Master",
+  githubUrl: "https://github.com/Fravelz-2/WEB-ICFES-Master",
   featured: true,
   year: 2026,
   inDevelopment: true,

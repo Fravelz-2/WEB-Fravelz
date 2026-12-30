@@ -191,8 +191,8 @@ GSAP cut notes: [`docs/audits/bundle-gsap-2026-07-15.md`](../audits/bundle-gsap-
 
 ### Previous version (Astro)
 
-- Branch [`archive/astro`](https://github.com/FraVelz/WEB-Fravelz/tree/archive/astro) and tag
-  [`astro-v1`](https://github.com/FraVelz/WEB-Fravelz/releases/tag/astro-v1).
+- Branch [`archive/astro`](https://github.com/Fravelz-2/WEB-Fravelz/tree/archive/astro) and tag
+  [`astro-v1`](https://github.com/Fravelz-2/WEB-Fravelz/releases/tag/astro-v1).
 
 ---
 

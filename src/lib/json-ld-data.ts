@@ -14,7 +14,7 @@ const PERSON = {
   name: "Francisco J. Vélez O.",
   alternateName: "Fravelz",
   jobTitle: "Fullstack Developer",
-  sameAs: ["https://github.com/FraVelz"],
+  sameAs: ["https://github.com/Fravelz-2"],
 } as const;
 
 export type JsonLdGraph = {

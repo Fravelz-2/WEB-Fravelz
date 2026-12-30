@@ -17,8 +17,8 @@ La raíz no es una página: redirige a `/es`, `/en`, `/ru` o `/zh`.
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-blue" alt="Licencia MIT"></a>
-  <a href="https://github.com/FraVelz/WEB-Fravelz/actions/workflows/ci.yml">
-    <img src="https://github.com/FraVelz/WEB-Fravelz/actions/workflows/ci.yml/badge.svg" alt="Estado de CI">
+  <a href="https://github.com/Fravelz-2/WEB-Fravelz/actions/workflows/ci.yml">
+    <img src="https://github.com/Fravelz-2/WEB-Fravelz/actions/workflows/ci.yml/badge.svg" alt="Estado de CI">
   </a>
 </p>
 

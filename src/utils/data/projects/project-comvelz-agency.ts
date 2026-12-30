@@ -32,7 +32,7 @@ export const projectComvelzAgency: Project = {
   technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Lucide"],
   category: "frontend",
   demoUrl: webs.comvelzAgency,
-  githubUrl: "https://github.com/FraVelz/comvelz-agency",
+  githubUrl: "https://github.com/Fravelz-2/comvelz-agency",
   featured: false,
   year: 2026,
   inDevelopment: false,

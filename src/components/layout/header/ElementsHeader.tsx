@@ -52,7 +52,7 @@ export default function ElementsHeader({ id, t, lang }: { id: string; t: Transla
 
       <div id="header-opc2" className="flex items-center justify-center gap-4">
         <a
-          href="https://github.com/FraVelz"
+          href="https://github.com/Fravelz-2"
           target="_blank"
           rel="noopener noreferrer"
           aria-label={t.project_view_github ?? "View on GitHub"}

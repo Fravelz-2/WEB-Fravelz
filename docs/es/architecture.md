@@ -196,8 +196,8 @@ Notas de recorte GSAP: [`docs/audits/bundle-gsap-2026-07-15.md`](../audits/bundl
 
 ### Versión anterior (Astro)
 
-- Rama [`archive/astro`](https://github.com/FraVelz/WEB-Fravelz/tree/archive/astro) y tag
-  [`astro-v1`](https://github.com/FraVelz/WEB-Fravelz/releases/tag/astro-v1).
+- Rama [`archive/astro`](https://github.com/Fravelz-2/WEB-Fravelz/tree/archive/astro) y tag
+  [`astro-v1`](https://github.com/Fravelz-2/WEB-Fravelz/releases/tag/astro-v1).
 
 ---
 

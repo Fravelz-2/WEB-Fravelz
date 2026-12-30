@@ -44,7 +44,7 @@ export const projectWebTodoList: Project = {
   ],
   category: "fullstack",
   demoUrl: webs.todoList,
-  githubUrl: "https://github.com/FraVelz/WEB-To-do-List",
+  githubUrl: "https://github.com/Fravelz-2/WEB-To-do-List",
   featured: false,
   year: 2026,
   inDevelopment: true,

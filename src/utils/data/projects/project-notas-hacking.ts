@@ -32,7 +32,7 @@ export const projectNotasHacking: Project = {
   technologies: ["Astro", "Starlight", "MDX", "Markdown"],
   category: "frontend",
   demoUrl: webs.notasHacking,
-  githubUrl: "https://github.com/FraVelz/WEB-Notas-de-Hacking",
+  githubUrl: "https://github.com/Fravelz-2/WEB-Notas-de-Hacking",
   year: 2025,
   inDevelopment: false,
   honesty: ["lab", "terminado"],

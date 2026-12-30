@@ -33,7 +33,7 @@ export const projectFravelzPortfolio: Project = {
   technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "GSAP"],
   category: "frontend",
   demoUrl: webs.portfolio,
-  githubUrl: "https://github.com/FraVelz/WEB-Fravelz",
+  githubUrl: "https://github.com/Fravelz-2/WEB-Fravelz",
   featured: true,
   year: 2026,
   inDevelopment: false,

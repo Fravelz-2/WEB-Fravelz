@@ -38,7 +38,7 @@ export const projectWebMarcadores: Project = {
   technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase", "Motion", "Recharts"],
   category: "fullstack",
   demoUrl: webs.webMarcadores,
-  githubUrl: "https://github.com/FraVelz/WEB-Marcadores",
+  githubUrl: "https://github.com/Fravelz-2/WEB-Marcadores",
   featured: true,
   year: 2026,
   inDevelopment: true,

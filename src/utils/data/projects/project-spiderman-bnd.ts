@@ -32,7 +32,6 @@ export const projectSpidermanBnd: Project = {
   technologies: ["Astro", "TypeScript", "GSAP", "Tailwind CSS", "React", "Canvas"],
   category: "frontend",
   demoUrl: webs.spiderman,
-  githubUrl: "https://github.com/FraVelz/spiderman-bnd-landing",
   privateRepo: true,
   featured: true,
   year: 2026,

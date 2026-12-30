@@ -41,7 +41,7 @@ export const projectWebProsperity: Project = {
   ],
   category: "frontend",
   demoUrl: webs.prosperity,
-  githubUrl: "https://github.com/FraVelz/WEB-Prosperity",
+  githubUrl: "https://github.com/Fravelz-2/WEB-Prosperity",
   featured: false,
   year: 2026,
   inDevelopment: true,

@@ -50,7 +50,7 @@ producto comercial abierto a rebranding genérico, sino del portafolio de su aut
 
 ## Pull requests
 
-1. **Fork** del repositorio [FraVelz/WEB-Fravelz](https://github.com/FraVelz/WEB-Fravelz).
+1. **Fork** del repositorio [Fravelz-2/WEB-Fravelz](https://github.com/Fravelz-2/WEB-Fravelz).
 2. **Rama descriptiva** (`git checkout -b feature/nombre-claro` o `fix/…`).
 3. **Commits** con [Conventional Commits](https://www.conventionalcommits.org/) en **inglés** (mensajes del commit).
 4. Antes de abrir el PR, en local: `pnpm lint` y `pnpm build` sin errores (salvo que el PR documente una excepción

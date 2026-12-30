@@ -11,7 +11,7 @@ Bilingual detail (ES / EN): [`docs/es/contribution.md`](./docs/es/contribution.m
 **Requirements:** Node.js **20+** (CI uses 22) · **pnpm** 11.x (see `packageManager` / workflow).
 
 ```bash
-git clone https://github.com/FraVelz/WEB-Fravelz.git
+git clone https://github.com/Fravelz-2/WEB-Fravelz.git
 cd WEB-Fravelz
 pnpm install
 pnpm dev

@@ -34,7 +34,7 @@ export const projectFvStore: Project = {
   technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Radix UI", "Firebase"],
   category: "fullstack",
   demoUrl: webs.fvStore,
-  githubUrl: "https://github.com/FraVelz/fv-store",
+  githubUrl: "https://github.com/Fravelz-2/fv-store",
   privateRepo: true,
   featured: false,
   year: 2026,

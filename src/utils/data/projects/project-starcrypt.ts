@@ -38,7 +38,7 @@ export const projectStarcrypt: Project = {
   technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Firebase", "Mercado Pago", "wagmi", "Vercel Blob"],
   category: "fullstack",
   demoUrl: webs.starcrypt,
-  githubUrl: "https://github.com/FraVelz/starcrypt",
+  githubUrl: "https://github.com/Fravelz-2/starcrypt",
   privateRepo: true,
   featured: true,
   year: 2026,

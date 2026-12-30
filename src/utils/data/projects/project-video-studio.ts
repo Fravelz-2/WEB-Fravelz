@@ -34,7 +34,7 @@ export const projectVideoStudio: Project = {
   technologies: ["Next.js", "React", "TypeScript", "FFmpeg", "Cloudflare R2", "SQLite", "pnpm monorepo"],
   category: "fullstack",
   demoUrl: webs.videoStudio,
-  githubUrl: "https://github.com/FraVelz/video-studio",
+  githubUrl: "https://github.com/Fravelz-2/video-studio",
   privateRepo: true,
   featured: true,
   year: 2026,

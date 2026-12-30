@@ -50,7 +50,7 @@ product open to generic rebranding, but the author’s portfolio.
 
 ## Pull requests
 
-1. **Fork** the [FraVelz/WEB-Fravelz](https://github.com/FraVelz/WEB-Fravelz) repository.
+1. **Fork** the [Fravelz-2/WEB-Fravelz](https://github.com/Fravelz-2/WEB-Fravelz) repository.
 2. **Use a descriptive branch** (`git checkout -b feature/clear-name` or `fix/…`).
 3. **Commits** use [Conventional Commits](https://www.conventionalcommits.org/) in **English** (commit messages).
 4. Before opening the PR, run `pnpm lint` and `pnpm build` locally with no errors (unless the PR documents an exception

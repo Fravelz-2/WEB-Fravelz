@@ -13,7 +13,7 @@
 | **Marca / usuario** | @Fravelz |
 | **Ubicación** | Bogotá, Colombia |
 | **Correo** | <fravelz@proton.me> |
-| **GitHub** | <https://github.com/FraVelz> |
+| **GitHub** | <https://github.com/Fravelz-2> |
 | **Rol en el sitio** | Desarrollador web — fullstack |
 
 **Proyecto portafolio (código y documentación):** repositorio con documentación bilingüe (ES/EN), comentarios y commits
@@ -139,7 +139,7 @@ desarrollo** en los datos.
   tests.
 - **Stack:** Next.js, React, TypeScript, Tailwind CSS, Vitest  
 - **Enlace demo:** <https://frontend-mentor-nextjs-one.vercel.app/>  
-- **Código:** <https://github.com/FraVelz/Frontend-Mentor-Nextjs>  
+- **Código:** <https://github.com/Fravelz-2/Frontend-Mentor-Nextjs>  
 - **Descripción larga (ES):** Next.js 16 y React 19; estructura por reto; índice de dificultades y estados; convenciones
   en repo; Vitest, ESLint, Prettier.
 - **Aprendizajes listados:** App Router y layouts anidados; aislamiento de retos en carpetas; datos de índice tipados.  
@@ -154,7 +154,7 @@ desarrollo** en los datos.
   con Capacitor.
 - **Stack:** Next.js, React, Firebase, TypeScript, Tailwind CSS, Capacitor  
 - **Demo:** <https://icfes-master.vercel.app/>  
-- **Código:** <https://github.com/FraVelz/WEB-ICFES-Master>  
+- **Código:** <https://github.com/Fravelz-2/WEB-ICFES-Master>  
 - **Contenido (ES):** por áreas (Matemáticas, Lenguaje, Ciencias, Sociales, Inglés), quizzes, simulacros, gamificación
   con **más de 40 logros** y seguimiento de progreso; versión móvil Android con Capacitor.
 
@@ -165,7 +165,7 @@ desarrollo** en los datos.
 - **Resumen:** gestor de tareas con bandejas (Inbox, Hoy, Próximos, Completadas), búsqueda y filtros.  
 - **Stack:** Next.js, React, Tailwind CSS, TypeScript  
 - **Demo:** <https://web-to-do-list-pi.vercel.app/> (revisar espacios al copiar la URL en datos del proyecto)  
-- **Código:** <https://github.com/FraVelz/WEB-To-do-List>  
+- **Código:** <https://github.com/Fravelz-2/WEB-To-do-List>  
 - **Descripción larga (ES):** Next.js 16, React 19, interfaz intuitiva, diseño responsive.
 
 ### 5. Marcadores (bookmarks)
@@ -186,7 +186,7 @@ desarrollo** en los datos.
   Markdown.
 - **Stack:** Astro, React, TypeScript, Tailwind CSS, Markdown  
 - **Demo:** <https://fravelz.github.io/WEB-Notas-de-Hacking>  
-- **Código:** <https://github.com/FraVelz/WEB-Notas-de-Hacking>  
+- **Código:** <https://github.com/Fravelz-2/WEB-Notas-de-Hacking>  
 - **Aprendizajes (ES):** migración de React a Astro; Content Collections; optimización y routing dinámico con Astro.  
 - **Detalles técnicos (ES):** Astro SSG, React para partes interactivas, Tailwind, Markdown, TypeScript.
 
@@ -284,7 +284,7 @@ Resumen de lo descrito en el README del repositorio del portafolio (FRONT):
 ## Metadatos del documento y licencia del código (referencia)
 
 - **Licencia del repositorio portafolio (README):** MIT.  
-- **Autor en README:** Fravelz — GitHub: FraVelz — <fravelz@proton.me>  
+- **Autor en README:** Fravelz — GitHub: Fravelz-2 — <fravelz@proton.me>  
 
 ---
 

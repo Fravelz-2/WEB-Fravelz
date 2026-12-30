@@ -30,7 +30,7 @@ export const projectFrontendMentorNextjs: Project = {
   featuredImage: frontendMentorNextImg,
   technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vitest"],
   category: "frontend",
-  githubUrl: "https://github.com/FraVelz/Frontend-Mentor-Nextjs",
+  githubUrl: "https://github.com/Fravelz-2/Frontend-Mentor-Nextjs",
   demoUrl: webs.frontendMentor,
   featured: false,
   year: 2026,

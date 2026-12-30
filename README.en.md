@@ -17,8 +17,8 @@ The root is not a page: it redirects to `/es`, `/en`, `/ru`, or `/zh`.
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
-  <a href="https://github.com/FraVelz/WEB-Fravelz/actions/workflows/ci.yml">
-    <img src="https://github.com/FraVelz/WEB-Fravelz/actions/workflows/ci.yml/badge.svg" alt="CI status">
+  <a href="https://github.com/Fravelz-2/WEB-Fravelz/actions/workflows/ci.yml">
+    <img src="https://github.com/Fravelz-2/WEB-Fravelz/actions/workflows/ci.yml/badge.svg" alt="CI status">
   </a>
 </p>
 
