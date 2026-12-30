@@ -97,7 +97,7 @@ WEB-Fravelz/
 ## Configuration and deployment
 
 - **Typical host**: [Vercel](https://vercel.com/) as a Next.js project (`pnpm build` / `pnpm start`).
-- **Reference site**: `https://fravelz.vercel.app/`.
+- **Reference site**: `https://web-fravelz.vercel.app/`.
 - The previous **Astro** version lives on branch `archive/astro` and tag `astro-v1`.
 
 [Return to readme...](../../README.md)

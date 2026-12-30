@@ -10,7 +10,7 @@
  *
  * Usage:
  *   LH_BASE_URL=http://127.0.0.1:3000 pnpm lighthouse:budget
- *   LH_BASE_URL=https://fravelz.vercel.app pnpm lighthouse:budget
+ *   LH_BASE_URL=https://web-fravelz.vercel.app pnpm lighthouse:budget
  *
  * Optional: LH_CHROME_PATH=/path/to/chrome (defaults to Playwright Chromium).
  * Exit 1 if any hard budget / score floor misses.

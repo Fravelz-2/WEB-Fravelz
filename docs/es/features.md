@@ -69,7 +69,7 @@
 ## Despliegue
 
 - **Recomendado**: [Vercel](https://vercel.com/) con preset Next.js
-- **URL**: <https://fravelz.vercel.app/>
+- **URL**: <https://web-fravelz.vercel.app/>
 
 [Regresar al readme...](../../README.md)
 

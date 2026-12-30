@@ -12,7 +12,7 @@
 
 <p align="center">Public portfolio: projects, CV, and contact in four languages.</p>
 
-The site is at [fravelz.vercel.app](https://fravelz.vercel.app).
+The site is at [web-fravelz.vercel.app](https://web-fravelz.vercel.app).
 The root is not a page: it redirects to `/es`, `/en`, `/ru`, or `/zh`.
 
 <p align="center">
@@ -69,7 +69,7 @@ pnpm dev
 Open [http://localhost:3001](http://localhost:3001). CI uses Node 22 and pnpm 11.1.1.
 
 > [!TIP]
-> `pnpm dev` is enough. The public URL already falls back to `https://fravelz.vercel.app` if you skip `.env.example`.
+> `pnpm dev` is enough. The public URL already falls back to `https://web-fravelz.vercel.app` if you skip `.env.example`.
 
 ## Usage
 

@@ -136,7 +136,7 @@ de carpetas** y las rutas concretas están en [Estructura del proyecto](./struct
 ## SEO y metadatos
 
 - **`metadata` y `metadataBase`** en el layout raíz apuntando al dominio de producción (p. ej.
-  `https://fravelz.vercel.app`).
+  `https://web-fravelz.vercel.app`).
 - **`src/app/sitemap.ts`**: genera entradas por idioma, listados de proyectos y **slug** de cada **`Project`**,
   reutilizando **`getAllProjects`** y **`languages`** para no duplicar rutas a mano.
 
@@ -192,7 +192,7 @@ Notas de recorte GSAP: [`docs/audits/bundle-gsap-2026-07-15.md`](../audits/bundl
 ### Despliegue recomendado: Vercel
 
 - Preset **Next.js**, comando de build **`pnpm build`**, conexión al repositorio para despliegues desde **`main`**.
-- URL de referencia: **<https://fravelz.vercel.app/>**
+- URL de referencia: **<https://web-fravelz.vercel.app/>**
 
 ### Versión anterior (Astro)
 

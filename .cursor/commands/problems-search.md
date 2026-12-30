@@ -18,7 +18,7 @@ la **probabilidad** de que el problema ocurra en la web desplegada.
 
 1. **Ejecutar comprobaciones automáticas** cuando sea posible (sin saltar hooks ni alterar git config):
    - `pnpm run lint`
-   - `pnpm run build` con `NEXT_PUBLIC_SITE_URL=https://fravelz.vercel.app` (como en CI)
+   - `pnpm run build` con `NEXT_PUBLIC_SITE_URL=https://web-fravelz.vercel.app` (como en CI)
    - Opcional si aporta valor: `pnpm run format:check`
 2. **Revisar el código y la configuración** según las áreas del apartado «Factores y prioridades» (abajo).
 3. **No inventar problemas**: cada hallazgo debe citar archivo/ruta o salida de comando; si algo es hipótesis, marcarlo

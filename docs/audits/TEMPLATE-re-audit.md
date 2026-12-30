@@ -15,7 +15,7 @@ Reference example: [`WEB-Fravelz-2026-07-09.md`](./WEB-Fravelz-2026-07-09.md).
 | Date | YYYY-MM-DD |
 | Auditor | |
 | Branch / commit | |
-| Prod URL | https://fravelz.vercel.app/ |
+| Prod URL | https://web-fravelz.vercel.app/ |
 | Previous audit | |
 
 ## Summary

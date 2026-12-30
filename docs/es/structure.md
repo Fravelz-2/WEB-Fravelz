@@ -100,7 +100,7 @@ WEB-Fravelz/
 ## Configuración y despliegue
 
 - **Producción típica**: [Vercel](https://vercel.com/) con proyecto Next (build: `pnpm build`, start: `pnpm start`).
-- **Sitio de referencia**: `https://fravelz.vercel.app/` (metadatos y enlaces canónicos).
+- **Sitio de referencia**: `https://web-fravelz.vercel.app/` (metadatos y enlaces canónicos).
 - La versión **Astro** anterior está en la rama `archive/astro` y el tag `astro-v1`.
 
 [Regresar al readme...](../../README.md)

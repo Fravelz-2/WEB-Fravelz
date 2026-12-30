@@ -8,7 +8,7 @@ Proyectos recientes:
 • WEB Marcadores — https://web-marcadores-woad.vercel.app/ (Next.js, Supabase, UI tipo explorador)
 • WEB To-Do List — https://web-to-do-list-pi.vercel.app/ (Next.js, Prisma/PostgreSQL, UI Inbox/Hoy/Próximo)
 • ICFES Master — https://icfes-master.vercel.app/ (Next.js, Supabase, GSAP, landing + app)
-• Portfolio: https://fravelz.vercel.app/es
+• Portfolio: https://web-fravelz.vercel.app/es
 • GitHub: https://github.com/Fravelz-2
 
 Me motiva construir una landing ágil bajo mucho tráfico, con navegación limpia, buen rendimiento y una experiencia visual cuidada. Estoy disponible al 100% en teletrabajo a jornada parcial (~20 h/semana) durante las dos semanas del proyecto.

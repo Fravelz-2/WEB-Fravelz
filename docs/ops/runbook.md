@@ -1,6 +1,6 @@
 # Runbook — Portafolio WEB-Fravelz (1 página)
 
-Incidents a hiring manager / yo-futuro puede resolver en &lt;15 min. Prod: <https://fravelz.vercel.app/> · Repo: `WEB-Fravelz`.
+Incidents a hiring manager / yo-futuro puede resolver en &lt;15 min. Prod: <https://web-fravelz.vercel.app/> · Repo: `WEB-Fravelz`.
 
 ---
 
@@ -39,7 +39,7 @@ Incidents a hiring manager / yo-futuro puede resolver en &lt;15 min. Prod: <http
 
 | Check | Acción |
 |-------|--------|
-| Build local | `NEXT_PUBLIC_SITE_URL=https://fravelz.vercel.app pnpm build` |
+| Build local | `NEXT_PUBLIC_SITE_URL=https://web-fravelz.vercel.app pnpm build` |
 | Lint | `pnpm lint` · `pnpm format:check` |
 | Audit | `pnpm audit --audit-level=high` (CI gate) |
 | Env | `NEXT_PUBLIC_SITE_URL`; opcional `NEXT_PUBLIC_SENTRY_DSN` (sin DSN = Sentry no-op) |

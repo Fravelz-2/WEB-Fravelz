@@ -18,7 +18,7 @@ export default defineConfig({
     timeout: 300_000,
     env: {
       ...process.env,
-      NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL ?? "https://fravelz.vercel.app",
+      NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL ?? "https://web-fravelz.vercel.app",
     },
   },
   projects: [{ name: "chromium", use: { ...devices["Desktop Chrome"] } }],

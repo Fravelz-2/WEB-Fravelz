@@ -131,7 +131,7 @@ A **conceptual** view of the portfolio: technical choices, reusable building blo
 ## SEO and metadata
 
 - **`metadata` and `metadataBase`** on the root layout pointing at the production domain (e.g.
-  `https://fravelz.vercel.app`).
+  `https://web-fravelz.vercel.app`).
 - **`src/app/sitemap.ts`**: emits entries per language, project listing routes, and each **`Project`** slug, reusing
   **`getAllProjects`** and **`languages`** so routes are not hand-duplicated.
 
@@ -187,7 +187,7 @@ GSAP cut notes: [`docs/audits/bundle-gsap-2026-07-15.md`](../audits/bundle-gsap-
 ### Recommended deployment: Vercel
 
 - **Next.js** preset, **`pnpm build`**, connect the repo for deploys from **`main`**.
-- Reference URL: **<https://fravelz.vercel.app/>**
+- Reference URL: **<https://web-fravelz.vercel.app/>**
 
 ### Previous version (Astro)
 

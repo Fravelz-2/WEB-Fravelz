@@ -68,7 +68,7 @@
 ## Deployment
 
 - **Recommended**: [Vercel](https://vercel.com/) with the Next.js preset
-- **URL**: <https://fravelz.vercel.app/>
+- **URL**: <https://web-fravelz.vercel.app/>
 
 [Return to readme...](../../README.md)
 

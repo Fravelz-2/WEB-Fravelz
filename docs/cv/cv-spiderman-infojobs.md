@@ -4,7 +4,7 @@
 
 <p class="meta">
 Bogotá, Colombia · fravelz@proton.me · Teletrabajo<br>
-Portfolio: https://fravelz.vercel.app/es · GitHub: https://github.com/Fravelz-2
+Portfolio: https://web-fravelz.vercel.app/es · GitHub: https://github.com/Fravelz-2
 </p>
 
 ## Perfil

@@ -1,6 +1,6 @@
 # Guion 10 min — Portafolio (hired)
 
-Plan 12 §7.A / ticket **A3-4**. Demo for a hiring manager. Live site: https://fravelz.vercel.app/
+Plan 12 §7.A / ticket **A3-4**. Demo for a hiring manager. Live site: https://web-fravelz.vercel.app/
 
 **Narrativa correcta:** junior+ craft + honesty de producto. Mid fullstack se demuestra en otros repos (ICFES / Marcadores), no “porque el portfolio está animado”.
 
