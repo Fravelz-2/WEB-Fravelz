@@ -67,8 +67,8 @@ export const webs = {
   minutosBogota: pick(WEB_PORTS.minutosBogota, "https://minutos-bogota.vercel.app/"),
   perspectivaNoticias: pick(WEB_PORTS.perspectivaNoticias, "https://perspectiva-noticias.vercel.app/"),
   spiderman: pick(WEB_PORTS.spiderman, "https://spiderman-bnd-landing-eight.vercel.app/"),
-  mejoresIdeas: pick(WEB_PORTS.mejoresIdeas, undefined),
-  geonexus: pick(WEB_PORTS.geonexus, undefined),
+  mejoresIdeas: pick(WEB_PORTS.mejoresIdeas, "https://mejores-ideas-web.vercel.app/"),
+  geonexus: pick(WEB_PORTS.geonexus, "https://geonexus-web.vercel.app/"),
   icfesAdmin: pick(WEB_PORTS.icfesAdmin, undefined),
 } as const;
 
